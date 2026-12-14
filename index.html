@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ViperGearLabs // Zero-Trust Edge Geospatial &amp; AI Systems</title>
+  <meta name="description" content="ViperGearLabs (Nomad International) builds zero-trust edge geospatial intelligence, GeoParquet 1.1.0 telemetry pipelines, and multi-model AI routing for mobile Linux and Android hardware." />
+  <style>
+    :root {
+      --bg: #07090b;
+      --panel: #0e1318;
+      --border: #1e2a35;
+      --text: #e6edf3;
+      --muted: #8b9bb0;
+      --accent: #00e676;
+      --crimson: #ff3b5c;
+      --mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 15% 10%, #101b24 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-family: var(--mono); font-weight: 700; letter-spacing: 0.08em; font-size: 1.05rem; }
+    .brand span { color: var(--crimson); }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      font-family: var(--mono); font-size: 0.72rem; padding: 4px 10px;
+      border: 1px solid var(--border); border-radius: 4px; background: var(--panel); color: var(--muted);
+    }
+    .badge.live { border-color: rgba(0,230,118,0.4); color: var(--accent); }
+    .hero { padding: 52px 0 36px; }
+    .kicker {
+      font-family: var(--mono); font-size: 0.82rem; color: var(--accent);
+      letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.12; letter-spacing: -0.02em; max-width: 820px; }
+    .lead { color: var(--muted); font-size: 1.08rem; max-width: 720px; margin-top: 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn {
+      font-family: var(--mono); font-size: 0.88rem; font-weight: 600;
+      padding: 12px 18px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); transition: border-color 0.15s, transform 0.15s;
+    }
+    .btn:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+    .btn.primary { background: var(--accent); color: #04120a; border-color: var(--accent); }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px; margin: 34px 0;
+    }
+    .stat {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 16px;
+    }
+    .stat .val { font-family: var(--mono); font-size: 1.45rem; font-weight: 700; color: var(--text); }
+    .stat .lbl { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    section { margin-top: 44px; }
+    h2 {
+      font-family: var(--mono); font-size: 1.1rem; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 16px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 20px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+    .tag {
+      display: inline-block; font-family: var(--mono); font-size: 0.72rem;
+      color: var(--crimson); margin-bottom: 8px; letter-spacing: 0.06em;
+    }
+    .terminal {
+      background: #050709; border: 1px solid var(--border); border-radius: 8px;
+      padding: 18px; font-family: var(--mono); font-size: 0.84rem; color: #b7f5d4;
+      overflow-x: auto;
+    }
+    .terminal .dim { color: var(--muted); }
+    footer {
+      margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 0.84rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">VIPER<span>GEAR</span>LABS // NOMAD INTERNATIONAL</div>
+      <div class="badge-row">
+        <span class="badge live">STATUS: OPERATIONAL</span>
+        <span class="badge">CAGE: 9Z8A2</span>
+        <span class="badge">USPTO PROV: 64/197,877</span>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="kicker">Zero-Trust Edge Geospatial &amp; Tactical AI</div>
+      <h1>Edge Intelligence Built to Run When the Cloud Goes Dark.</h1>
+      <p class="lead">
+        ViperGearLabs engineers hardened mobile Linux automation, GeoParquet 1.1.0 telemetry pipelines,
+        and compliant ArcGIS orbital mapping workflows for off-the-shelf Android/Termux and ARM64/x86_64 field hardware.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://huggingface.co/datasets/Nomad1775/ViperGearLab-Terminal-Data" target="_blank" rel="noopener">Explore GeoParquet Dataset</a>
+        <a class="btn" href="https://github.com/jonathantaylor89408-lang/N0m4dviper" target="_blank" rel="noopener">GitHub: N0m4dviper</a>
+        <a class="btn" href="mailto:Nomad@vipergearlab.com">Partner Inquiries</a>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="val">1,302</div><div class="lbl">Audited Executable Modules</div></div>
+      <div class="stat"><div class="val">GeoParquet 1.1.0</div><div class="lbl">Lakehouse-Ready Telemetry</div></div>
+      <div class="stat"><div class="val">Kotlin + Termux</div><div class="lbl">Native Mobile &amp; Edge Runtime</div></div>
+      <div class="stat"><div class="val">Zero-Trust</div><div class="lbl">127.0.0.1 Proxy &amp; SHA-256 Vaults</div></div>
+    </div>
+
+    <section>
+      <h2>// Core Architecture</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="tag">ANDROID // GIS</div>
+          <h3>Viper Omega Radar &amp; AI Tactical Utility</h3>
+          <p>
+            Mobile field situational awareness package (<code>com.viper.vipergearlab.viper</code>) engineered for
+            disconnected, intermittent, and limited-bandwidth (DIL) environments, migrating onto native
+            ArcGIS Maps SDK for Kotlin for compliant short-term tactical caching.
+          </p>
+        </div>
+        <div class="card">
+          <div class="tag">EDGE LINUX // AUTOMATION</div>
+          <h3>N0m4dviper / v1perc0d3 Framework</h3>
+          <p>
+            Self-healing Bash and Python automation stack running on Android/Termux and Linux nodes.
+            Features a local <code>127.0.0.1</code> multi-model failover proxy, strict POSIX isolation
+            (<code>umask 077</code>), automated syntax auditing (<code>viper_wash</code>), and offline Git mirroring.
+          </p>
+        </div>
+        <div class="card">
+          <div class="tag">OPEN DATA // AI LAKEHOUSE</div>
+          <h3>GeoParquet Terminal Telemetry</h3>
+          <p>
+            Structured, cryptographically verified edge telemetry published on Hugging Face for direct
+            ingestion into Snowflake, Databricks, BigQuery, and orbital analytics pipelines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>// Live Node Telemetry Spec</h2>
+      <div class="terminal">
+<span class="dim"># VIPER-OMEGA EDGE MANIFEST</span>
+ENTITY:   ViperGearLabs (DBA of Nomad International) — Las Vegas, NV
+REPO:     github.com/jonathantaylor89408-lang/N0m4dviper
+DATASET:  huggingface.co/datasets/Nomad1775/ViperGearLab-Terminal-Data
+TIERS:    Trial | Core Utility | Ultra Commander
+CONTACT:  Nomad@vipergearlab.com
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 ViperGearLabs // Nomad International. Las Vegas, Nevada.</div>
+      <div>
+        <a href="https://sites.google.com/view/privacypolicyforvipergearlab" target="_blank" rel="noopener">Privacy Policy</a>
+        &nbsp;&middot;&nbsp;
+        <a href="mailto:Nomad@vipergearlab.com">Nomad@vipergearlab.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
