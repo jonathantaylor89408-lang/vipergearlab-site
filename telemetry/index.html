@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telemetry &amp; GeoParquet Spec // ViperGearLabs</title>
+  <meta name="description" content="GeoParquet 1.1.0 terminal telemetry schema, SHA-256 provenance manifests, and lakehouse integration specs for ViperGearLabs." />
+  <style>
+    :root {
+      --bg: #07090b; --panel: #0e1318; --border: #1e2a35;
+      --text: #e6edf3; --muted: #8b9bb0; --accent: #00e676; --crimson: #ff3b5c;
+      --mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: radial-gradient(circle at 15% 10%, #101b24 0%, var(--bg) 55%); color: var(--text); font-family: var(--sans); line-height: 1.65; min-height: 100vh; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { font-family: var(--mono); font-weight: 700; letter-spacing: 0.08em; font-size: 1rem; color: var(--text); }
+    .brand span { color: var(--crimson); }
+    nav { display: flex; gap: 16px; font-family: var(--mono); font-size: 0.85rem; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 36px 0 8px; }
+    .meta { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
+    h2 { font-family: var(--mono); font-size: 1rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin: 28px 0 12px; }
+    .card h3 { font-size: 1.02rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    pre { background: #050709; border: 1px solid var(--border); border-radius: 8px; padding: 18px; font-family: var(--mono); font-size: 0.83rem; color: #b7f5d4; overflow-x: auto; }
+    .btn { display: inline-block; margin-top: 14px; font-family: var(--mono); font-size: 0.85rem; font-weight: 600; padding: 10px 16px; border-radius: 6px; background: var(--accent); color: #04120a; }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.84rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">VIPER<span>GEAR</span>LABS // NOMAD INTERNATIONAL</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/telemetry/">Telemetry</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </header>
+
+    <h1>GeoParquet 1.1.0 &amp; Edge Telemetry</h1>
+    <div class="meta">DATASET: Nomad1775/ViperGearLab-Terminal-Data &nbsp;|&nbsp; PATENT PROV: 64/197,877 &nbsp;|&nbsp; MODULES: 1,305 AUDITED</div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Apache GeoParquet 1.1.0</h3>
+        <p>Columnar, compressed telemetry records engineered for direct ingestion into Snowflake, Databricks Delta Sharing, BigQuery, and DuckDB without ETL friction.</p>
+      </div>
+      <div class="card">
+        <h3>SHA-256 Provenance</h3>
+        <p>Every consolidated bundle (<code>.v1p34c0de</code>) and telemetry batch is hash-chained and verified via <code>viper_wash</code> with zero-error syntax enforcement.</p>
+      </div>
+      <div class="card">
+        <h3>Native ArcGIS Kotlin Path</h3>
+        <p>Mobile field situational awareness transitioning onto native ArcGIS Maps SDK for Kotlin with compliant short-term tactical caching for DIL operations.</p>
+      </div>
+    </div>
+
+    <h2>// Quick Ingestion Example (Python / DuckDB)</h2>
+    <pre>import duckdb
+
+con = duckdb.connect()
+con.execute("INSTALL httpfs; LOAD httpfs;")
+df = con.execute("""
+  SELECT *
+  FROM read_parquet('hf://datasets/Nomad1775/ViperGearLab-Terminal-Data/**/*.parquet')
+  LIMIT 10
+""").df()
+print(df)</pre>
+
+    <a class="btn" href="https://huggingface.co/datasets/Nomad1775/ViperGearLab-Terminal-Data" target="_blank" rel="noopener">Open Dataset on Hugging Face</a>
+
+    <footer>
+      <div>&copy; 2026 ViperGearLabs // Nomad International</div>
+      <div><a href="/">Back to Home</a> &nbsp;&middot;&nbsp; <a href="/privacy/">Privacy Policy</a></div>
+    </footer>
+  </div>
+</body>
+</html>

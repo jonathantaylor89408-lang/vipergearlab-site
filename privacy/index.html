@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy // ViperGearLabs</title>
+  <meta name="description" content="Privacy Policy and Data Safety disclosures for ViperGearLabs (Nomad International) and Viper Omega (com.viper.vipergearlab.viper)." />
+  <style>
+    :root {
+      --bg: #07090b; --panel: #0e1318; --border: #1e2a35;
+      --text: #e6edf3; --muted: #8b9bb0; --accent: #00e676; --crimson: #ff3b5c;
+      --mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: radial-gradient(circle at 15% 10%, #101b24 0%, var(--bg) 55%); color: var(--text); font-family: var(--sans); line-height: 1.65; min-height: 100vh; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { font-family: var(--mono); font-weight: 700; letter-spacing: 0.08em; font-size: 1rem; color: var(--text); }
+    .brand span { color: var(--crimson); }
+    nav { display: flex; gap: 16px; font-family: var(--mono); font-size: 0.85rem; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 36px 0 8px; }
+    .meta { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); margin-bottom: 28px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 22px; margin-bottom: 18px; }
+    h2 { font-family: var(--mono); font-size: 1rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+    p, li { color: var(--muted); font-size: 0.95rem; }
+    ul { margin: 8px 0 0 20px; }
+    li { margin-bottom: 6px; }
+    code { font-family: var(--mono); color: #b7f5d4; font-size: 0.88em; }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.84rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">VIPER<span>GEAR</span>LABS // NOMAD INTERNATIONAL</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/telemetry/">Telemetry</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <div class="meta">EFFECTIVE: DECEMBER 14, 2026 &nbsp;|&nbsp; PACKAGE: com.viper.vipergearlab.viper &nbsp;|&nbsp; ENTITY: VIPERGEARLABS (LAS VEGAS, NV)</div>
+
+    <div class="card">
+      <h2>1. Zero-Trust Local-First Architecture</h2>
+      <p>
+        ViperGearLabs (DBA of Nomad International) designs <strong>Viper Omega / Viper AI Tactical Utility</strong>
+        (<code>com.viper.vipergearlab.viper</code>) and the <code>N0m4dviper</code> edge runtime to operate on a
+        local-first, zero-trust model. Core processing, local loopback routing (<code>127.0.0.1</code>), and
+        cryptographic manifest verification execute directly on your device.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Data Collection &amp; Permissions</h2>
+      <ul>
+        <li><strong>No Personal Data Sale:</strong> We do not sell, rent, or broker personal user data to third-party advertisers or data brokers.</li>
+        <li><strong>Location &amp; Mapping:</strong> When geospatial mapping features are active, device coordinates are used solely to render map views and authorized ArcGIS Location Platform services. Raw third-party basemap tiles are never redistributed.</li>
+        <li><strong>Billing &amp; Purchases:</strong> In-app purchases and subscriptions (Trial, Core Utility, Ultra Commander) are processed exclusively through Google Play Billing or Gumroad. ViperGearLabs does not store raw payment card numbers.</li>
+        <li><strong>Crash &amp; Diagnostics:</strong> Minimal technical diagnostics may be logged locally on-device to support troubleshooting and are never transmitted without explicit user action.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Data Retention &amp; Deletion</h2>
+      <p>
+        Local cache files and configuration vaults are stored inside user-controlled device directories with strict
+        POSIX permissions (<code>0700</code>/<code>0600</code>) and can be purged at any time by uninstalling the
+        application or clearing app storage. For any account, billing, or data-deletion request, contact us directly.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Contact &amp; Compliance</h2>
+      <p>
+        <strong>ViperGearLabs // Nomad International</strong><br />
+        Las Vegas, Nevada, USA (CAGE: 9Z8A2)<br />
+        Email: <a href="mailto:Nomad@vipergearlab.com">Nomad@vipergearlab.com</a>
+      </p>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 ViperGearLabs // Nomad International</div>
+      <div><a href="/">Back to Home</a> &nbsp;&middot;&nbsp; <a href="/telemetry/">Telemetry Spec</a></div>
+    </footer>
+  </div>
+</body>
+</html>
