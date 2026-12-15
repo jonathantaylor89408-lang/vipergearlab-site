@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viper Omega Radar — Viper Gearlabs // Nomad International</title>
+  <style>
+    :root {
+      --bg: #080a0d; --panel: #10141b; --border: #1f2836;
+      --crimson: #e6243b; --emerald: #00e676; --cyan: #00d8ff;
+      --gold: #f5b942; --text: #e6edf3; --muted: #8b949e;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace; background: radial-gradient(circle at top, #141923 0%, var(--bg) 60%); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 32px 20px 64px; }
+    .hero { border: 1px solid var(--border); background: linear-gradient(145deg, #11161f 0%, #090c10 100%); border-radius: 14px; padding: 40px 28px; text-align: center; box-shadow: 0 0 40px rgba(230,36,59,0.12); }
+    .eyebrow { color: var(--emerald); font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; }
+    h1 { margin: 10px 0 12px; font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 span { color: var(--crimson); }
+    .sub { color: var(--muted); max-width: 780px; margin: 0 auto 26px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 8px; font-weight: 700; letter-spacing: 0.06em; text-decoration: none; text-transform: uppercase; font-size: 0.85rem; }
+    .btn-gumroad { background: var(--crimson); color: #fff; border: 1px solid #ff4d63; }
+    .btn-grok { background: rgba(245,185,66,0.14); color: var(--gold); border: 1px solid var(--gold); }
+    .btn-play { background: rgba(0,230,118,0.1); color: var(--emerald); border: 1px solid var(--emerald); }
+    .btn-manual { background: rgba(0,216,255,0.1); color: var(--cyan); border: 1px solid var(--cyan); }
+    h2 { margin: 48px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.08em; font-size: 1.35rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 0; }
+    .card img { width: 100%; height: auto; border-radius: 6px; display: block; }
+    .card figcaption { color: var(--muted); font-size: 0.8rem; margin-top: 8px; word-break: break-all; }
+    .tag { display: inline-block; font-size: 0.72rem; padding: 2px 8px; border-radius: 4px; border: 1px solid var(--crimson); color: var(--crimson); margin-bottom: 8px; text-transform: uppercase; }
+    .tag.green { border-color: var(--emerald); color: var(--emerald); }
+    .tag.cyan { border-color: var(--cyan); color: var(--cyan); }
+    .tag.gold { border-color: var(--gold); color: var(--gold); }
+    .card h3 { margin: 4px 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
+    .example { color: var(--text) !important; font-size: 0.88rem !important; border-left: 2px solid var(--gold); padding-left: 10px; }
+    pre { background: #07090c; border: 1px solid var(--border); padding: 10px; border-radius: 6px; overflow-x: auto; font-size: 0.8rem; color: var(--emerald); }
+    table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; font-size: 0.92rem; }
+    th { background: #141a24; color: var(--cyan); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.08em; }
+    code { color: var(--emerald); background: #0a0d12; padding: 2px 6px; border-radius: 4px; }
+    .muted { color: var(--muted); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero" id="downloads">
+      <div class="eyebrow">Viper Gearlabs // Nomad International</div>
+      <h1>VIPER OMEGA <span>RADAR</span></h1>
+      <p class="sub">3D Esri Satellite Mosaic • Orbital Dome &amp; Sat-Beam Tracking • Live Voice AI Captions • Counter-Intel SIGINT • Standalone Desktop &amp; Grok.me Command Deck.</p>
+      <div class="badges">
+        <a class="btn btn-gumroad" href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Available on Gumroad</a>
+        <a class="btn btn-grok" href="https://vipergearlab.grok.me" target="_blank" rel="noopener">Launch vipergearlab.grok.me</a>
+        <a class="btn btn-play" href="#pricing">Coming to Google Play Store</a>
+        <a class="btn btn-manual" href="docs/VIPER_OMEGA_MANUAL.md">Operator's Manual</a>
+      </div>
+    </section>
+
+    <h2 id="grok-portal">Live Command Deck — vipergearlab.grok.me</h2>
+    <div class="card">
+      <span class="tag gold">Web &amp; Standalone Companion</span>
+      <h3>ViperGearLab Grok.me Command Deck</h3>
+      <p>Direct browser and standalone app-window access to the Viper Gearlabs command deck. Included with your Gumroad suite and desktop launchers.</p>
+      <a class="btn btn-grok" href="https://vipergearlab.grok.me" target="_blank" rel="noopener">Open https://vipergearlab.grok.me</a>
+    </div>
+
+    <h2 id="installers">Standalone &amp; Desktop Application Installs</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag green">Linux / Termux / ChromeOS</span>
+        <h3>Standalone Shell &amp; Desktop Installer</h3>
+        <p>Clones the public Viper suite, installs the <code>viper-desktop</code> command, and registers a Linux/ChromeOS desktop app launcher linked to <code>vipergearlab.grok.me</code>.</p>
+        <pre>curl -fsSL https://vipergearlab.com/installers/install.sh | bash</pre>
+        <a class="btn btn-manual" href="installers/install.sh" download>Download install.sh</a>
+      </div>
+      <div class="card">
+        <span class="tag cyan">Windows 10 / 11 Desktop</span>
+        <h3>Windows Standalone App Installer</h3>
+        <p>Creates a native standalone desktop app shortcut running <code>vipergearlab.grok.me</code> in dedicated app-window mode (no browser chrome).</p>
+        <pre>irm https://vipergearlab.com/installers/install.ps1 | iex</pre>
+        <a class="btn btn-manual" href="installers/install.ps1" download>Download install.ps1</a>
+      </div>
+      <div class="card">
+        <span class="tag">Android &amp; Full Suite</span>
+        <h3>Gumroad Release Pack &amp; Play Store</h3>
+        <p>Full offline bundle containing installers, Operator's Manual, checkout policy, SHA-256 checksums, and consolidated suite modules.</p>
+        <a class="btn btn-gumroad" href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Get Gumroad Bundle</a>
+      </div>
+    </div>
+
+    <h2>Studio &amp; Field Showcase</h2>
+    <div class="grid">
+      <div class="card"><p class="muted">Viper Omega Radar studio &amp; field showcase assets updating shortly.</p></div>
+    </div>
+
+    <h2 id="pricing">Pricing &amp; Checkout Policy Alignment</h2>
+    <table>
+      <thead>
+        <tr><th>Channel</th><th>Tier / SKU</th><th>Pricing &amp; Terms</th><th>Checkout &amp; Refund Policy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Google Play Store</strong><br><code>com.viper.vipergearlab.viper</code></td>
+          <td>30-Minute Tactical Trial</td>
+          <td><strong>$1.00</strong> one-time (25-min upgrade prompt)</td>
+          <td>Processed via Google Play Billing v7; standard Google Play refund rules apply.</td>
+        </tr>
+        <tr>
+          <td><strong>Google Play Store</strong><br><code>com.viper.vipergearlab.viper</code></td>
+          <td>Commander Pack</td>
+          <td><strong>$15.00</strong> one-time permanent unlock</td>
+          <td>Processed via Google Play Billing v7; instant in-app entitlement.</td>
+        </tr>
+        <tr>
+          <td><strong>Gumroad Store</strong><br><a href="https://nomadone.gumroad.com" target="_blank" rel="noopener" style="color:var(--cyan)">nomadone.gumroad.com</a></td>
+          <td>Trial / Core Utility / Ultra Commander</td>
+          <td>One-time digital license (exact tier pricing displayed at Gumroad checkout)</td>
+          <td>Gumroad acts as Merchant of Record. 14-day review for corrupted files, checksum mismatch, or duplicate charges via <code>Nomad@vipergearlab.com</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px;">Full policy: <a href="docs/CHECKOUT_POLICY.md" style="color:var(--cyan)">Checkout &amp; Refund Policy</a> &bull; <a href="https://vipergearlab.com/privacy/" style="color:var(--cyan)">Privacy Policy</a></p>
+
+    <h2>Master Tool List — Viper Gearlabs Suite</h2>
+    <table>
+      <thead>
+        <tr><th>Tool / Module</th><th>Platform</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>Viper Omega Radar</code></td><td>Android</td><td>Flagship tactical situational awareness app (<code>com.viper.vipergearlab.viper</code>) with 3D Mosaic, SIGINT, and Voice AI.</td></tr>
+        <tr><td><code>vipergearlab.grok.me</code></td><td>Web / Desktop</td><td>Standalone browser &amp; desktop app-window command deck.</td></tr>
+        <tr><td><code>3D SAT MAP / Mosaic Radar</code></td><td>Android</td><td>3x3, 4x4, and 8x8 Esri 3D satellite/topo tile engine with live orbital sweep and variable zoom.</td></tr>
+        <tr><td><code>Omni Feed &amp; SIGINT Profiler</code></td><td>Android</td><td>Real-time stream for <code>SIGINT TARGETS</code>, <code>TERMUX FEED</code>, <code>LIVE VOICE</code>, <code>OMNI CHAT</code>, and <code>RF THERMAL HEATMAP</code>.</td></tr>
+        <tr><td><code>Gemini Live Voice Engine</code></td><td>Android</td><td>Bidirectional tactical AI voice assistant (<code>VIPER_TF2</code> / <code>SID_TITAN_AI</code>) with live threat captions.</td></tr>
+        <tr><td><code>masterscript.sh / vpr-*.sh</code></td><td>Termux / Linux</td><td>Core runtime, recon, shield hardening (<code>umask 077</code>), and vault orchestration scripts.</td></tr>
+        <tr><td><code>install.sh / install.ps1</code></td><td>Linux / Windows</td><td>Standalone desktop &amp; Termux installers packaged for website and Gumroad distribution.</td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      <span>&copy; 2026 Viper Gearlabs // Nomad International</span>
+      <span><a href="https://vipergearlab.com/privacy/">Privacy Policy</a> &bull; <a href="docs/CHECKOUT_POLICY.md">Checkout Policy</a> &bull; <a href="https://vipergearlab.grok.me" target="_blank" rel="noopener">Grok.me Deck</a> &bull; <a href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Gumroad</a></span>
+    </footer>
+  </div>
+</body>
+</html>
