@@ -1,0 +1,13 @@
+{
+  "app_name": "Viper Omega",
+  "package_name": "com.viper.vipergearlab.viper",
+  "versionName": "44.5",
+  "versionCode": 1795915466,
+  "official_portal": "https://vipergearlab.com",
+  "assetlinks_url": "https://vipergearlab.com/.well-known/assetlinks.json",
+  "aab_sha256": "1d957167b93c78d49cb8eb44ad19298d7d2e39655c34988548315ab43cc8199b",
+  "billing_library": "9.2.1",
+  "https_only": true,
+  "zero_ad": true,
+  "updated_utc": "2026-12-16T23:14:17Z"
+}
