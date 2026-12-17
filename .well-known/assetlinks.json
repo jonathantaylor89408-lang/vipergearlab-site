@@ -4,7 +4,9 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.viper.vipergearlab.viper",
-      "sha256_cert_fingerprints": ["C3:A1:3E:0E:BA:98:F5:4C:5D:75:A8:A8:45:3D:44:62:92:5B:C8:68:D4:F0:60:1B:EE:83:E5:E4:36:4E"]
+      "sha256_cert_fingerprints": [
+        "B8:90:4E:07:B8:2E:02:46:E6:13:11:F9:07:34:9D:22:6B:A3:33:59:72:4A:63:C9:23:5D:73:1B:49:19:83:86"
+      ]
     }
   }
 ]
