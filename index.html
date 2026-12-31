@@ -201,29 +201,151 @@
 </section>
 <!-- VIPER-GALLERY-END -->
 <!-- VIPER_PRICING_START -->
-<section id="pricing" style="max-width:960px;margin:48px auto;padding:24px;font-family:system-ui,sans-serif;color:#e5e7eb;">
-  <h2 style="text-align:center;font-size:1.8rem;margin-bottom:24px;letter-spacing:1px;">VIPER OMEGA // LICENSE TIERS</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
-    <div style="border:1px solid #374151;border-radius:10px;padding:20px;background:#111827;">
-      <h3 style="margin:0 0 8px;">Trial (30-Min)</h3>
-      <div style="font-size:2rem;font-weight:700;margin-bottom:12px;">$1</div>
-      <p style="font-size:0.9rem;color:#9ca3af;margin-bottom:16px;">Full 30-minute field test of Viper Omega telemetry and Termux modules.</p>
-      <a href="https://nomadone.gumroad.com" target="_blank" rel="noopener" style="display:block;text-align:center;padding:10px;background:#2563eb;color:#fff;text-decoration:none;border-radius:6px;font-weight:600;">Start $1 Trial</a>
+<!-- === VIPERGEARLABS UNIFIED PRICING SECTION === -->
+<section id="pricing" class="vgl-pricing" aria-labelledby="vgl-pricing-title">
+  <style>
+    .vgl-pricing {
+      --vgl-bg: #070d14;
+      --vgl-card: #0d1722;
+      --vgl-border: #1b3144;
+      --vgl-accent: #00e6a8;
+      --vgl-accent-dim: rgba(0, 230, 168, 0.14);
+      --vgl-text: #e6f1f8;
+      --vgl-muted: #8ea6ba;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--vgl-bg);
+      color: var(--vgl-text);
+      padding: 3.5rem 1.25rem;
+    }
+    .vgl-pricing-wrap { max-width: 1100px; margin: 0 auto; }
+    .vgl-pricing-header { text-align: center; margin-bottom: 2.5rem; }
+    .vgl-pricing-header h2 { margin: 0 0 0.5rem; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: 0.04em; text-transform: uppercase; }
+    .vgl-pricing-header p { margin: 0; color: var(--vgl-muted); font-size: 0.98rem; }
+    .vgl-track { margin-bottom: 2.75rem; }
+    .vgl-track-label { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid var(--vgl-border); padding-bottom: 0.65rem; margin-bottom: 1.25rem; }
+    .vgl-track-label h3 { margin: 0; font-size: 1.1rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--vgl-accent); }
+    .vgl-track-label span { font-size: 0.85rem; color: var(--vgl-muted); }
+    .vgl-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .vgl-card { background: var(--vgl-card); border: 1px solid var(--vgl-border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .vgl-card.vgl-featured { border-color: var(--vgl-accent); box-shadow: 0 0 24px var(--vgl-accent-dim); }
+    .vgl-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #04130f; background: var(--vgl-accent); padding: 0.2rem 0.55rem; border-radius: 4px; margin-bottom: 0.75rem; }
+    .vgl-card h4 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+    .vgl-price { font-size: 2rem; font-weight: 800; margin: 0.25rem 0 0.75rem; color: #ffffff; }
+    .vgl-price small { font-size: 0.85rem; font-weight: 500; color: var(--vgl-muted); }
+    .vgl-list { list-style: none; padding: 0; margin: 0 0 1.5rem; color: var(--vgl-muted); font-size: 0.92rem; line-height: 1.55; }
+    .vgl-list li::before { content: "▸ "; color: var(--vgl-accent); }
+    .vgl-btn { display: block; text-align: center; text-decoration: none; font-weight: 700; padding: 0.75rem 1rem; border-radius: 6px; border: 1px solid var(--vgl-accent); color: var(--vgl-accent); transition: background 0.15s ease, color 0.15s ease; }
+    .vgl-btn:hover, .vgl-card.vgl-featured .vgl-btn { background: var(--vgl-accent); color: #04130f; }
+    .vgl-note { text-align: center; color: var(--vgl-muted); font-size: 0.84rem; margin-top: 1rem; }
+  </style>
+  <div class="vgl-pricing-wrap">
+    <header class="vgl-pricing-header">
+      <h2 id="vgl-pricing-title">Viper Omega // License Tiers</h2>
+      <p>Choose Android mobile licensing via Google Play or the full desktop &amp; Termux suite via Gumroad.</p>
+    </header>
+
+    <div class="vgl-track">
+      <div class="vgl-track-label">
+        <h3>Mobile — Google Play (Android)</h3>
+        <span>In-app purchases via Google Play Billing v7</span>
+      </div>
+      <div class="vgl-grid">
+        <article class="vgl-card">
+          <div>
+            <h4>30-Minute Tactical Trial</h4>
+            <div class="vgl-price">$1.00 <small>/ one-time session</small></div>
+            <ul class="vgl-list">
+              <li>Full Viper Omega Radar mobile evaluation</li>
+              <li>3D SAT MAP &amp; tactical telemetry preview</li>
+              <li>25-minute upgrade prompt to Commander Pack</li>
+            </ul>
+          </div>
+          <a class="vgl-btn" href="https://play.google.com/store/apps/details?id=com.viper.vipergearlab.viper" target="_blank" rel="noopener">Get on Google Play</a>
+        </article>
+        <article class="vgl-card vgl-featured">
+          <div>
+            <span class="vgl-badge">Mobile Full Unlock</span>
+            <h4>Mobile Commander Pack</h4>
+            <div class="vgl-price">$15.00 <small>/ one-time</small></div>
+            <ul class="vgl-list">
+              <li>Permanent Android unlock for Viper Omega Radar</li>
+              <li>Full 3D SAT MAP Mosaic Radar &amp; Omni Feed</li>
+              <li>Gemini Live Voice Engine &amp; threat captions</li>
+            </ul>
+          </div>
+          <a class="vgl-btn" href="https://play.google.com/store/apps/details?id=com.viper.vipergearlab.viper" target="_blank" rel="noopener">Unlock on Google Play</a>
+        </article>
+      </div>
     </div>
-    <div style="border:1px solid #10b981;border-radius:10px;padding:20px;background:#111827;">
-      <h3 style="margin:0 0 8px;">Core Utility</h3>
-      <div style="font-size:2rem;font-weight:700;margin-bottom:12px;">$15</div>
-      <p style="font-size:0.9rem;color:#9ca3af;margin-bottom:16px;">Permanent Core license, network diagnostics, watchdogs, and Termux scripts.</p>
-      <a href="https://nomadone.gumroad.com" target="_blank" rel="noopener" style="display:block;text-align:center;padding:10px;background:#10b981;color:#000;text-decoration:none;border-radius:6px;font-weight:700;">Get Core ($15)</a>
+
+    <div class="vgl-track">
+      <div class="vgl-track-label">
+        <h3>Desktop &amp; Full Suite — Gumroad</h3>
+        <span>Windows, Linux &amp; Termux installers (install.ps1, install.sh, ZIP)</span>
+      </div>
+      <div class="vgl-grid">
+        <article class="vgl-card">
+          <div>
+            <h4>Trial</h4>
+            <div class="vgl-price">$5 <small>/ starter</small></div>
+            <ul class="vgl-list">
+              <li>Entry desktop &amp; Termux evaluation package</li>
+              <li>Baseline installer scripts included</li>
+              <li>Verify local workflow before full rollout</li>
+            </ul>
+          </div>
+          <a class="vgl-btn" href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </article>
+        <article class="vgl-card">
+          <div>
+            <h4>Core Utility</h4>
+            <div class="vgl-price">$44 <small>/ one-time</small></div>
+            <ul class="vgl-list">
+              <li>Permanent Core Utility suite license</li>
+              <li>Includes ViperGearLab-Setup.exe &amp; CoreUtilities.zip</li>
+              <li>Cross-platform install.ps1 and install.sh</li>
+            </ul>
+          </div>
+          <a class="vgl-btn" href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </article>
+        <article class="vgl-card vgl-featured">
+          <div>
+            <span class="vgl-badge">Full Command Suite</span>
+            <h4>Ultra Commander</h4>
+            <div class="vgl-price">$59 <small>/ one-time</small></div>
+            <ul class="vgl-list">
+              <li>Complete ViperGearLabs tactical automation suite</li>
+              <li>Real-time AI automation &amp; technical stream management</li>
+              <li>Zero-trust resilience tooling + all installers &amp; archives</li>
+            </ul>
+          </div>
+          <a class="vgl-btn" href="https://nomadone.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad</a>
+        </article>
+      </div>
     </div>
-    <div style="border:1px solid #ef4444;border-radius:10px;padding:20px;background:#111827;">
-      <h3 style="margin:0 0 8px;">Oohrah Commander</h3>
-      <div style="font-size:2rem;font-weight:700;margin-bottom:12px;">$29</div>
-      <p style="font-size:0.9rem;color:#9ca3af;margin-bottom:16px;">Full tactical suite, AI automation, priority updates, and all Commander modules.</p>
-      <a href="https://nomadone.gumroad.com" target="_blank" rel="noopener" style="display:block;text-align:center;padding:10px;background:#ef4444;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;">Deploy Commander ($29)</a>
+
+    <div class="vgl-track" style="margin-bottom: 1rem;">
+      <div class="vgl-track-label">
+        <h3>Enterprise &amp; Data Licensing — Direct B2B</h3>
+        <span>Agencies, research hubs &amp; geospatial data partnerships</span>
+      </div>
+      <div class="vgl-card">
+        <div>
+          <h4>Enterprise / GeoParquet Data License</h4>
+          <div class="vgl-price">Custom <small>/ direct invoice</small></div>
+          <ul class="vgl-list">
+            <li>Multi-seat licensing &amp; custom Termux/Linux deployments</li>
+            <li>GeoParquet telemetry &amp; orbital imagery pipeline integration</li>
+          </ul>
+        </div>
+        <a class="vgl-btn" href="mailto:Nomad@vipergearlab.com?subject=ViperGearLabs%20Enterprise%20Inquiry">Contact Nomad@vipergearlab.com</a>
+      </div>
     </div>
+
+    <p class="vgl-note">All Gumroad downloads are SHA-256 verified. Mobile licenses are managed exclusively through Google Play.</p>
   </div>
 </section>
+<!-- === END VIPERGEARLABS UNIFIED PRICING SECTION === -->
 <!-- VIPER_PRICING_END -->
 </body>
 </html>
